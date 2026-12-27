@@ -1,0 +1,44 @@
+name: Update Purple Contribution Grid
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/contrib-grid.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  update-grid:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate purple contribution matrix SVG
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_contrib.py
+
+      - name: Commit updated SVG if changed
+        run: |
+          if [ -n "$(git status --porcelain assets/contrib-grid.svg)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/contrib-grid.svg
+            git commit -m "Update live purple contribution matrix"
+            git push
+          else
+            echo "No contribution grid changes."
+          fi
