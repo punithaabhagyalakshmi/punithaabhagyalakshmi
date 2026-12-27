@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 6" width="1200" height="6">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0B1F"/>
+      <stop offset="28%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#00D4FF">
+        <animate attributeName="offset" values="0.25;0.75;0.25" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#0D0B1F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="3" y="1.5" rx="1.5" fill="url(#divGrad)"/>
+</svg>
