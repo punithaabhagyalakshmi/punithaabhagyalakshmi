@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0B1F"/>
+      <stop offset="35%" stop-color="#5B21B6"/>
+      <stop offset="70%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0B1F" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D0B1F" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" rx="14" fill="url(#footBg)"/>
+  <path fill="url(#footWave)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="
+        M0,0 L1200,0 L1200,45 C950,95 700,15 450,55 C240,88 100,25 0,48 Z;
+        M0,0 L1200,0 L1200,62 C950,18 700,90 450,42 C240,12 100,72 0,40 Z;
+        M0,0 L1200,0 L1200,45 C950,95 700,15 450,55 C240,88 100,25 0,48 Z
+      "/>
+  </path>
+  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E0E7FF" letter-spacing="1.2">Crafted with code &amp; curiosity  •  @punithaabhagyalakshmi</text>
+</svg>
