@@ -164,8 +164,8 @@
 
 <br/><br/>
 
-<!-- Contribution Activity Graph -->
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=punithaabhagyalakshmi&bg_color=0D0B1F&color=A5B4FC&line=00D4FF&point=9D4EDD&area=true&area_color=7C3AED&hide_border=false&border_color=7C3AED&custom_title=Contribution%20Graph" alt="Contribution Activity Graph" />
+<!-- Live Auto-Updating Purple + Electric Blue Contribution Matrix -->
+<img width="98%" src="./assets/contrib-grid.svg" alt="Punithaa's Contribution Matrix" />
 
 </div>
 
