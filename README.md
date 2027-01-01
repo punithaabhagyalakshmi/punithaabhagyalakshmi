@@ -94,47 +94,48 @@
 
 ## 🚀 Featured Projects
 
+<!-- FEATURED_PROJECTS:START -->
 <div align="center">
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🚀 AIRSLICE</h3>
+      <p align="center">
+        <a href="https://github.com/punithaabhagyalakshmi/AIRSLICE"><img src="./assets/badge-repo.svg" alt="View Repo" /></a>&nbsp;
+        <a href="https://airslice-play.vercel.app"><img src="./assets/badge-live.svg" alt="Live Demo" /></a>
+      </p>
+      <p>High-FPS browser-based hand-tracking fruit slicing game</p>
+      <p><code>TypeScript</code></p>
+    </td>
     <td width="50%" valign="top">
       <h3 align="center">✨ BriefReady</h3>
       <p align="center">
         <a href="https://github.com/punithaabhagyalakshmi/BriefReady"><img src="./assets/badge-repo.svg" alt="View Repo" /></a>&nbsp;
         <a href="https://brief-ready-ai.vercel.app"><img src="./assets/badge-live.svg" alt="Live Demo" /></a>
       </p>
-      <p>AI-powered platform that transforms raw project ideas into structured requirements, guided clarification flows, and polished project briefs.</p>
+      <p>AI-powered platform for project brief generation, requirements analysis, and clarification management.</p>
       <p><code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Gemini</code> <code>Groq</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">🎓 StudyFlow AI</h3>
       <p align="center">
         <a href="https://github.com/punithaabhagyalakshmi/StudyFlow"><img src="./assets/badge-repo.svg" alt="View Repo" /></a>&nbsp;
         <a href="https://study-flowww.lovable.app"><img src="./assets/badge-live.svg" alt="Live Demo" /></a>
       </p>
-      <p>An AI Academic Operating System — plan semesters, generate flashcards from notes, get AI tutoring, and build consistent focus habits in one workspace.</p>
+      <p>Built StudyFlow AI — explore the source code and documentation on GitHub.</p>
       <p><code>TypeScript</code> <code>React</code> <code>Tailwind</code> <code>Supabase</code> <code>AI SDK</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🎨 FreeFlow</h3>
+      <h3 align="center">🚀 punithaa-portfolio</h3>
       <p align="center">
-        <a href="https://github.com/punithaabhagyalakshmi/FreeFlow"><img src="./assets/badge-repo.svg" alt="View Repo" /></a>&nbsp;
-        <a href="https://free-flow-nine.vercel.app"><img src="./assets/badge-live.svg" alt="Live Demo" /></a>
+        <a href="https://github.com/punithaabhagyalakshmi/punithaa-portfolio"><img src="./assets/badge-repo.svg" alt="View Repo" /></a>&nbsp;
+        <a href="https://punithaabhagyalakshmi.vercel.app"><img src="./assets/badge-live.svg" alt="Live Demo" /></a>
       </p>
-      <p><em>Draw Beyond Touch.</em> An AI-powered browser air-drawing app using real-time webcam hand tracking and gesture recognition — zero installs needed.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>MediaPipe</code> <code>Gemini</code> <code>Vite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🏥 CareSync360</h3>
-      <p align="center">
-        <a href="https://github.com/punithaabhagyalakshmi/CareSync360-Smart-Hospital-Management-System"><img src="./assets/badge-repo.svg" alt="View Repo" /></a>&nbsp;
-        <img src="./assets/badge-forgex.svg" alt="FORGEX 2026" />
-      </p>
-      <p>Smart Hospital Workflow &amp; Patient Visit Management System built in a 10-hour hackathon at Anna University with emergency prioritization &amp; real-time tracking.</p>
-      <p><code>Python</code> <code>Flask</code> <code>Firebase</code> <code>JavaScript</code> <code>HTML/CSS</code></p>
+      <p>Built punithaa-portfolio — explore the source code and documentation on GitHub.</p>
+      <p><code>CSS</code></p>
     </td>
   </tr>
 </table>
@@ -142,13 +143,17 @@
 <p>
   <sub>
     <b>More Builds:</b>
+    <a href="https://github.com/punithaabhagyalakshmi/FreeFlow">FreeFlow</a> ·
+    <a href="https://github.com/punithaabhagyalakshmi/CareSync360-Smart-Hospital-Management-System">CareSync360-Smart-Hospital-Management-System</a> ·
     <a href="https://github.com/punithaabhagyalakshmi/DigitalDistractionBreaker">DigitalDistractionBreaker</a> (Snowstorm Hackathon) ·
-    <a href="https://github.com/punithaabhagyalakshmi/punithaa-portfolio">Portfolio Website</a> ·
-    <a href="https://github.com/punithaabhagyalakshmi/codealpha_python_tasks">CodeAlpha Python Tasks</a>
+    <a href="https://github.com/punithaabhagyalakshmi/OIBSIP_WebDevelopment_Task3">OIBSIP_WebDevelopment_Task3</a> ·
+    <a href="https://github.com/punithaabhagyalakshmi/codealpha_python_tasks">CodeAlpha Python Tasks</a> ·
+    <a href="https://github.com/punithaabhagyalakshmi/OIBSIP_WebDevelopment_Task1">OIBSIP_WebDevelopment_Task1</a>
   </sub>
 </p>
 
 </div>
+<!-- FEATURED_PROJECTS:END -->
 
 <br/>
 
