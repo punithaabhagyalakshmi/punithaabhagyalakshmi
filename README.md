@@ -106,7 +106,7 @@
         <a href="https://airslice-play.vercel.app"><img src="./assets/badge-live.svg" alt="Live Demo" /></a>
       </p>
       <p>High-FPS browser-based hand-tracking fruit slicing game</p>
-      <p><code>TypeScript</code></p>
+      <p><code>TypeScript</code> <code>HTML</code> <code>CSS</code></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">✨ BriefReady</h3>
@@ -135,7 +135,7 @@
         <a href="https://punithaabhagyalakshmi.vercel.app"><img src="./assets/badge-live.svg" alt="Live Demo" /></a>
       </p>
       <p>Built punithaa-portfolio — explore the source code and documentation on GitHub.</p>
-      <p><code>CSS</code></p>
+      <p><code>CSS</code> <code>HTML</code> <code>JavaScript</code></p>
     </td>
   </tr>
 </table>
